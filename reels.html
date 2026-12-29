@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reels — ATELIER</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="page-archive">
+    <div class="loader" data-loader role="status" aria-label="Loading ATELIER">
+      <div class="loader-inner">
+        <p class="scene-label">Scene 00</p>
+        <span class="star" aria-hidden="true"></span>
+        <div class="loader-mark">ATELIER</div>
+        <div class="loader-bar"><span data-loader-bar></span></div>
+        <p class="loader-pct" data-loader-pct>0%</p>
+        <p class="loader-caption">Entering the house</p>
+      </div>
+    </div>
+
+    <header class="site-header" data-header>
+      <a class="logo" href="index.html" aria-label="ATELIER home">ATELIER</a>
+      <button class="menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="site-menu">
+        <span class="menu-lines" aria-hidden="true"><i></i><i></i></span>
+        MENU
+      </button>
+    </header>
+
+    <div class="menu" id="site-menu" data-menu hidden>
+      <button class="menu-close" type="button" data-menu-close>CLOSE</button>
+      <nav aria-label="Site">
+        <a href="index.html#hero">HOME</a>
+        <a href="index.html#brand">ABOUT</a>
+        <a href="index.html#contact">CONTACT</a>
+      </nav>
+      <p class="menu-foot">A creative house for moving pictures</p>
+    </div>
+
+    <main>
+      <section class="archive-hero">
+        <h1>Reels</h1>
+        <p>Short scenes, pulled from the shelf one frame at a time.</p>
+        <a class="back-link" href="index.html">← Back to home</a>
+        <p class="shelf-help">Drag left or right — the shelf loops</p>
+      </section>
+      <div class="shelf" data-shelf aria-label="Reels shelf"></div>
+      <p class="shelf-count" data-shelf-count>01 / 08</p>
+    </main>
+
+    <div class="player" data-player hidden>
+      <button class="player-close" type="button" data-player-close>CLOSE</button>
+      <div class="player-frame">
+        <canvas></canvas>
+      </div>
+      <p class="player-caption" data-player-caption></p>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/motion.js"></script>
+    <script src="js/site.js"></script>
+  </body>
+</html>

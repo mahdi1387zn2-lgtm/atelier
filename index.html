@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ATELIER — Creative House</title>
+    <meta
+      name="description"
+      content="ATELIER is a creative house for moving image, voice, and rooms that hold attention."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="page-home">
+    <div class="loader" data-loader role="status" aria-label="Loading ATELIER">
+      <div class="loader-inner">
+        <p class="scene-label">Scene 00</p>
+        <span class="star" aria-hidden="true"></span>
+        <div class="loader-mark">ATELIER</div>
+        <div class="loader-bar"><span data-loader-bar></span></div>
+        <p class="loader-pct" data-loader-pct>0%</p>
+        <p class="loader-caption">Entering the house</p>
+      </div>
+    </div>
+
+    <header class="site-header" data-header>
+      <a class="logo" href="#hero" aria-label="ATELIER home">ATELIER</a>
+      <button class="menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="site-menu">
+        <span class="menu-lines" aria-hidden="true"><i></i><i></i></span>
+        MENU
+      </button>
+    </header>
+
+    <div class="menu" id="site-menu" data-menu hidden>
+      <button class="menu-close" type="button" data-menu-close>CLOSE</button>
+      <nav aria-label="Site">
+        <a href="#hero">HOME</a>
+        <a href="#brand">ABOUT</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+      <p class="menu-foot">A creative house for moving pictures</p>
+    </div>
+
+    <main>
+      <section class="hero" id="hero" data-nav-theme="dark">
+        <canvas class="hero-film" data-film="hero" aria-hidden="true"></canvas>
+        <div class="hero-shade"></div>
+        <div class="grain"></div>
+        <div class="hero-copy">
+          <h1>THE WORK ISN'T IN A GRID.</h1>
+          <h1>IT LIVES IN THE ROOM.</h1>
+        </div>
+        <p class="scroll-hint">Scroll to enter</p>
+      </section>
+
+      <section class="projects" id="projects" data-nav-theme="light">
+        <p class="projects-lead">Scenes from the house, found by moving through them.</p>
+
+        <div class="projects-stage">
+          <div class="projects-titleblock" aria-hidden="true">
+            <span class="star star-a"></span>
+            <span class="star star-b"></span>
+            <span class="star star-c"></span>
+            <span class="ratio r-169">16:9</span>
+            <span class="ratio r-916">9:16</span>
+            <span class="ratio r-43">4:3</span>
+            <h2>our<br />projects</h2>
+          </div>
+
+          <a class="folder folder-reels" href="reels.html">
+            <span class="folder-tab"></span>
+            <article>
+              <canvas data-film="reels-preview" aria-hidden="true"></canvas>
+              <div class="folder-hover">
+                <p class="kicker">Archive · Gateway</p>
+                <h3>Reels</h3>
+                <p>Short · Rhythm · Feed</p>
+                <p class="enter">Enter the reels archive</p>
+              </div>
+            </article>
+          </a>
+
+          <a class="folder folder-podcasts" href="podcasts.html">
+            <span class="folder-tab"></span>
+            <article>
+              <canvas data-film="podcasts-preview" aria-hidden="true"></canvas>
+              <div class="folder-hover">
+                <p class="kicker">Folder</p>
+                <h3>Podcasts</h3>
+                <p>Voice · Narrative · Culture</p>
+                <p class="enter">Explore →</p>
+              </div>
+            </article>
+          </a>
+
+          <a class="folder folder-videos" href="videos.html">
+            <span class="folder-tab"></span>
+            <article>
+              <canvas data-film="videos-preview" aria-hidden="true"></canvas>
+              <div class="folder-hover">
+                <p class="kicker">Archive · Gateway</p>
+                <h3>Videos</h3>
+                <p>Cinema · Direction · Craft</p>
+                <p class="enter">Enter the videos archive</p>
+              </div>
+            </article>
+          </a>
+
+          <p class="scene-note">Selected scenes from the house</p>
+        </div>
+
+        <div class="clients">
+          <p class="kicker muted">The house has worked with</p>
+          <ul>
+            <li>NORTHLINE</li>
+            <li>LUMEN CAFE</li>
+            <li>ORBIT HOTEL</li>
+            <li>KITE</li>
+            <li>MARA</li>
+            <li>SOLSTICE</li>
+            <li>VELA</li>
+            <li>HARBOR</li>
+            <li>NIMA</li>
+            <li>FIELD NOTES</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="brand" id="brand" data-nav-theme="dark">
+        <div class="brand-sticky">
+          <p class="brand-kicker">here is a creative house</p>
+          <div class="brand-word" data-brand-word>
+            <span>ATELIER</span>
+            <span class="brand-word-fill" data-brand-fill>ATELIER</span>
+          </div>
+          <p class="brand-line" data-brand-line>
+            Moving image, voice, and rooms that hold attention.
+          </p>
+          <div class="grain"></div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" data-nav-theme="dark">
+        <div class="contact-grid">
+          <div>
+            <p class="kicker">Scene 04</p>
+            <h2>Start a<br />conversation</h2>
+            <form class="inquiry" data-inquiry novalidate>
+              <label>
+                <span>Name</span>
+                <input name="name" autocomplete="name" required />
+              </label>
+              <label>
+                <span>Phone</span>
+                <input name="phone" type="tel" autocomplete="tel" required />
+              </label>
+              <label>
+                <span>Email <em>(optional)</em></span>
+                <input name="email" type="email" autocomplete="email" />
+              </label>
+              <label>
+                <span>Company <em>(optional)</em></span>
+                <input name="company" />
+              </label>
+              <label>
+                <span>Message</span>
+                <textarea name="message" rows="4" required></textarea>
+              </label>
+              <p class="form-error" data-form-error hidden></p>
+              <p class="form-ok" data-form-ok hidden>Inquiry saved on this device. The house has it.</p>
+              <button type="submit">Send inquiry</button>
+            </form>
+          </div>
+          <aside>
+            <div class="contact-item">
+              <p>Studio</p>
+              <span>By appointment</span>
+            </div>
+            <div class="contact-item">
+              <p>Email</p>
+              <a href="mailto:hello@atelier.house">hello@atelier.house</a>
+            </div>
+            <div class="contact-item">
+              <p>Instagram</p>
+              <span>@atelier.house</span>
+            </div>
+            <p class="ghost-word">ATELIER</p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/motion.js"></script>
+    <script src="js/site.js"></script>
+  </body>
+</html>
